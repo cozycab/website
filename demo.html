@@ -29,6 +29,9 @@
 const MASS={handy:[390,844],tablet:[1180,820]},APP='https://cozycab.github.io/?demo=web';
 const $=(i)=>document.getElementById(i),klein=matchMedia('(max-width:699px)');
 let geladen='';
+// demo.html#ausrichten öffnet gleich die Ansicht zum Ausrichten
+const ziel=location.hash==='#ausrichten'?'&ausrichten':'';
+if(ziel)document.querySelectorAll('a[href^="https://cozycab.github.io/"]').forEach((a)=>a.href+=ziel);
 let art=location.hash==='#tablet'?'tablet':'handy';
 function passt(){
   if(klein.matches)return;                       // auf dem Handy öffnet der Knopf die Demo direkt
@@ -38,7 +41,7 @@ function passt(){
   $('geraet').className='geraet g-'+art;$('geraet').style.width=(w+2*r)+'px';$('geraet').style.left=Math.max(0,(platz-(w+2*r)*k)/2)+'px';$('geraet').style.transform='scale('+k+')';
   $('buehne').style.height=Math.ceil((h+2*r)*k)+'px';
   if(geladen!==art){                             // jedes Gerät lädt frisch, damit das Layout sicher zur Breite passt
-    geladen=art;$('app').classList.remove('da');$('app').onload=()=>$('app').classList.add('da');$('app').src=APP+'&g='+art;
+    geladen=art;$('app').classList.remove('da');$('app').onload=()=>$('app').classList.add('da');$('app').src=APP+ziel+'&g='+art;
   }
 }
 function waehle(g,merken){
@@ -52,7 +55,7 @@ addEventListener('resize',passt);waehle(art);
 </script>
 <footer><div class="b">
 <nav aria-label="Rechtliches"><a href="index.html">Startseite</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
-<p>Truma, CP plus, LevelControl, Mopeka, MOLL und SwitchBot sind Namen oder Marken ihrer Hersteller. COZYCAB ist ein eigenständiges Produkt und steht in keiner Verbindung zu diesen Firmen.</p>
+<p>Truma, CP plus, LevelControl, Mopeka, MOLL, SwitchBot und CaraTech EasyLevel sind Namen oder Marken ihrer Hersteller. COZYCAB ist ein eigenständiges Produkt und steht in keiner Verbindung zu diesen Firmen.</p>
 </div></footer>
 </body>
 </html>
