@@ -25,7 +25,10 @@ section{padding-block:clamp(64px,9vw,116px)}
 .kopf{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:22px}
 .kopf nav{display:flex;gap:28px} .kopf nav a{color:#fff;text-decoration:none;font-weight:500;padding-block:9px} .kopf nav a:hover{text-decoration:underline}
 .wort{margin-left:52%;padding-top:clamp(90px,21vh,200px)}
-.auftakt h1{font-size:clamp(44px,5.6vw,76px);letter-spacing:-.03em;line-height:1.02}
+/* Überschrift immer einzeilig: die Größe richtet sich nach der Breite der Textspalte */
+.wort{container-type:inline-size}
+.auftakt h1{position:relative;font-size:min(76px,11.8cqi);letter-spacing:-.03em;line-height:1.02;white-space:nowrap}
+.muetze{position:absolute;left:-.13em;top:-.66em;width:1.34em;height:auto;max-width:none;overflow:visible;transform:rotate(-11deg)} .muetze[hidden]{display:none}
 .auftakt .vor{font-size:clamp(18px,1.6vw,20px);line-height:1.5;margin-top:18px;max-width:30em}
 .tun{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 
@@ -83,7 +86,6 @@ footer{padding-block:36px 48px;font-size:15px;color:var(--dim)} footer .b{displa
 .wisch{display:none} .planung{margin-top:16px}
 @media (max-width:560px){.tablet{overflow-x:auto} .tablet img{width:680px;max-width:none} .wisch{display:inline}
  .plan{padding:14px 6px} .plan svg g{font-size:9.8px} .plan svg text[font-size="7.8"]{font-size:8.2px} .plan svg text[y="210"]{font-size:8.6px} .plan svg text[font-size="9.6"]{font-size:10.6px}}
-@media (max-width:420px){.auftakt h1{font-size:40px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* Demo-Seite */
