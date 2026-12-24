@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1195" viewBox="0 0 1800 1195">
+<!-- Gleiche Maße wie ankommen.webp: liegt deckungsgleich darüber und bleibt so auf jeder Bildschirmgröße am Bulli -->
+<defs>
+<radialGradient id="s"><stop offset="0" stop-color="#ffc56b" stop-opacity=".55"/><stop offset="1" stop-color="#ffc56b" stop-opacity="0"/></radialGradient>
+<clipPath id="r"><path d="M0-230H90V10H0Z"/></clipPath>
+<clipPath id="u"><path d="M-68-24Q-42-44-24-82Q0-74 24-82Q42-44 68-24Q0-4-68-24Z"/><path d="M-54-68Q-32-88-18-122Q0-115 18-122Q32-88 54-68Q0-50-54-68Z"/></clipPath>
+<g id="t"><path d="M-68-24Q-42-44-24-82Q0-74 24-82Q42-44 68-24Q0-4-68-24Z"/><path d="M-54-68Q-32-88-18-122Q0-115 18-122Q32-88 54-68Q0-50-54-68Z"/><path d="M-40-110Q-16-134 0-178Q16-134 40-110Q0-94-40-110Z"/></g>
+</defs>
+<g transform="translate(578 1080) scale(1.5)">
+<ellipse cx="4" cy="2" rx="74" ry="9" fill="#0b1723" opacity=".55"/>
+<ellipse cy="4" rx="120" ry="20" fill="url(#s)" opacity=".7"/>
+<path d="M-9-24H9V2H-9Z" fill="#5b3a26"/>
+<use href="#t" fill="#1f5a48"/>
+<g clip-path="url(#r)"><use href="#t" fill="#2f7a60"/></g>
+<path d="M-54-68Q0-50 54-68L48-62Q0-42-48-62ZM-40-110Q0-94 40-110L34-104Q0-86-34-104Z" fill="#123c33" opacity=".55" clip-path="url(#u)"/>
+<g fill="none" stroke="#ffe9c9" stroke-width="3" stroke-linecap="round"><path d="M-25-128Q4-114 21-142"/><path d="M-37-84Q8-66 31-98"/><path d="M-49-38Q10-20 43-52"/></g>
+<g fill="#ffd27a"><circle cx="-12" cy="-123" r="4.5"/><circle cx="11" cy="-127" r="4.5"/><circle cx="-20" cy="-79" r="4.5"/><circle cx="14" cy="-82" r="4.5"/><circle cx="-26" cy="-32" r="4.5"/><circle cx="24" cy="-37" r="4.5"/></g>
+<g><circle cx="-2" cy="-103" r="7.5" fill="#dc3a32"/><circle cx="-34" cy="-68" r="7.5" fill="#f08a3c"/><circle cx="34" cy="-70" r="7.5" fill="#dc3a32"/><circle cx="-2" cy="-52" r="7.5" fill="#f08a3c"/><circle cx="-48" cy="-24" r="7.5" fill="#dc3a32"/><circle cx="2" cy="-16" r="7.5" fill="#dc3a32"/><circle cx="48" cy="-25" r="7.5" fill="#f08a3c"/></g>
+<circle cy="-182" r="42" fill="url(#s)"/>
+<path d="M0-204 5.9-190.1 20.9-188.8 9.5-178.9 12.9-164.2 0-172 -12.9-164.2 -9.5-178.9 -20.9-188.8 -5.9-190.1Z" fill="#fff3cf" stroke="#b5651a" stroke-width="2" stroke-linejoin="round"/>
+</g></svg>

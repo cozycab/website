@@ -28,7 +28,7 @@ section{padding-block:clamp(64px,9vw,116px)}
 /* Überschrift immer einzeilig: die Größe richtet sich nach der Breite der Textspalte */
 .wort{container-type:inline-size}
 .auftakt h1{position:relative;font-size:min(76px,11.8cqi);letter-spacing:-.03em;line-height:1.02;white-space:nowrap}
-.muetze{position:absolute;left:-.13em;top:-.66em;width:1.34em;height:auto;max-width:none;overflow:visible;transform:rotate(-11deg)} .muetze[hidden]{display:none}
+.muetze{position:absolute;left:-.13em;top:-.66em;width:1.34em;height:auto;max-width:none;overflow:visible;transform:rotate(-11deg)} .muetze[hidden]{display:none} .baum[hidden]{display:none}
 .raketen{position:absolute;right:.1em;bottom:.93em;width:2.9em;height:auto;max-width:none;overflow:visible} .raketen[hidden]{display:none}
 .himmel{right:auto;bottom:auto;left:22%;top:10%;width:min(25vw,360px);z-index:-1;opacity:.9}
 .auftakt .vor{font-size:clamp(18px,1.6vw,20px);line-height:1.5;margin-top:18px;max-width:30em}
